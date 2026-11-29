@@ -50,8 +50,10 @@ const fh = factualHeadline(m); const rec = recordLine(m);
 const seoTitle = MEASURE_SEO[m.id] ?? `${m.title}, Australia`;
 // The question, then the live figure, then a closing line. The closing line, then the period, are dropped whole before
 // anything is cut mid-sentence; only a question and figure that overflow on their own are word-cut.
-const figureLine = (withPeriod: boolean) => `Latest: ${headlineText(m.headline)} ${m.headline.caption}${withPeriod && m.headline.period ? ` (${m.headline.period})` : ''}.`;
-const descTries = [fitParts([m.question, figureLine(true)], ['Official figures, sourced and checked daily.']), fitParts([m.question, figureLine(false)])];
+const figureLine = (withPeriod: boolean, withCaption = true) => `Latest: ${headlineText(m.headline)}${withCaption ? ` ${m.headline.caption}` : ''}${withPeriod && m.headline.period ? ` (${m.headline.period})` : ''}.`;
+// Where even the question and the captioned figure overflow, the caption is dropped whole (the figure and its period stay) before anything is cut mid-sentence.
+const descTries = [fitParts([m.question, figureLine(true)], ['Official figures, sourced and checked daily.']), fitParts([m.question, figureLine(false)]),
+  fitParts([m.question, figureLine(true, false)], ['Official figures, sourced and checked daily.']), fitParts([m.question, figureLine(false, false)])];
 const seoDesc = descTries.find((d) => !d.endsWith('…')) ?? descTries[1];
 const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
   { '@type': 'ListItem', position: 1, name: SITE.name, item: new URL(url(), Astro.site).href },

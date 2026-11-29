@@ -48,10 +48,12 @@ for (const f of readdirSync(join(here, 'src/lib')).filter((f) => /^disputes-.*\.
   const id = s.match(/\bid: '([^']+)'/)?.[1], on = s.match(/verified_on: '(\d{4}-\d{2}-\d{2})'/)?.[1];
   if (id && on) checkedOn[id] = on;
 }
-const STATIC_PAGES = /^\/(about|classrooms|find|for|learn(\/[^/]+)?|make-your-own-chart|methodology|my)\/$/;
+const backflipsOn = readJson('src/data/backflips.json').verified_on;
+const STATIC_PAGES = /^\/(about|find|leadership|learn(\/[^/]+)?|make-your-own-chart|methodology|my)\/$/;
 function lastmodFor(pathname) {
   const c = pathname.match(/^\/controversies\/([^/]+)\/$/);
   if (c) return checkedOn[c[1]] ? new Date(`${checkedOn[c[1]]}T00:00:00Z`).toISOString() : figuresAt;
+  if (pathname === '/backflips/' && backflipsOn) return new Date(`${backflipsOn}T00:00:00Z`).toISOString();
   if (STATIC_PAGES.test(pathname)) return undefined;
   return figuresAt;
 }
