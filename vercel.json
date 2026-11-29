@@ -3,6 +3,13 @@
   "trailingSlash": true,
   "redirects": [
     { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/:path*/index.html", "destination": "/:path*/", "permanent": true }
+    { "source": "/:path*/index.html", "destination": "/:path*/", "permanent": true },
+    { "source": "/classrooms/", "destination": "/learn/", "permanent": true },
+    { "source": "/for/", "destination": "/about/", "permanent": true },
+    { "source": "/measures/bulk_billing/", "destination": "/measures/", "permanent": false },
+    { "source": "/measures/employment/", "destination": "/measures/", "permanent": false },
+    { "source": "/measures/wholesale_gas/", "destination": "/measures/", "permanent": false },
+    { "source": "/measures/womens_participation/", "destination": "/measures/", "permanent": false },
+    { "source": "/measures/gender_pay_gap/", "destination": "/measures/", "permanent": false }
   ]
 }

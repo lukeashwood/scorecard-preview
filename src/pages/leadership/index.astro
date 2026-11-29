@@ -35,8 +35,14 @@ const WONG: Q[] = [
   { who: 'The Nightly', role: 'news report, Senate estimates', about: 'Penny Wong', quote: 'Penny Wong and officials from the Prime Minister’s department dodged repeated questions', src: { title: 'Anthony Albanese accused of ISIS bride ‘cover up’ after officials fail to answer basic questions', url: 'https://thenightly.com.au/politics/anthony-albanese-accused-of-isis-bride-cover-up-after-officials-fail-to-answer-basic-questions-c-20268332' } },
   { who: 'The Nightly', role: 'news report, Senate estimates', about: 'Penny Wong and Murray Watt', quote: 'stonewalled a multi-pronged Coalition attempt', src: { title: 'Labor’s refusal to answer Dural caravan briefing timelines a ‘contradiction’ and a ‘cover-up’', url: 'https://thenightly.com.au/politics/labors-refusal-to-answer-dural-caravan-briefing-timelines-a-contradiction-and-a-cover-up-coalition-c-17831319' } },
 ];
+const pageUrl = new URL(url('leadership/'), Astro.site).href;
+const jsonld = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Tired government, tired answers', description: 'Decades in Parliament and it shows: what commentators say about how Albanese, Wong and the Cabinet answer hard questions, and the case for term limits.',
+  url: pageUrl, mainEntityOfPage: pageUrl, datePublished: '2026-11-28', inLanguage: 'en-AU', image: new URL(url('share/page/leadership.png'), Astro.site).href,
+  about: CABINET.slice(0, 5).map(([name, jobTitle]) => ({ '@type': 'Person', name, jobTitle })),
+  citation: [...ALBO, ...WONG].map((q) => ({ '@type': 'CreativeWork', name: q.src.title, url: q.src.url })),
+  publisher: { '@type': 'Organization', name: 'Gov Score', url: new URL(url(), Astro.site).href } };
 ---
-<Base title="Tired leadership: the case for fresh blood" description="Decades in Parliament and it shows: what commentators say about how Albanese, Wong and the Cabinet communicate and answer questions, and the case for term limits." section="leadership/">
+<Base title="Tired leadership: the case for fresh blood" description="Decades in Parliament and it shows: what commentators say about how Albanese, Wong and the Cabinet answer hard questions, and the case for term limits." section="leadership/" jsonld={jsonld} ogImage={url('share/page/leadership.png')} ogImageAlt="Tired government, tired answers: the case for fresh blood in Canberra">
   <div class="wrap-narrow pt-10 md:pt-14">
     <p class="eyebrow">Leadership · fresh blood</p>
     <h1 class="display mt-2 text-[clamp(34px,4.6vw,52px)]">Tired government, tired answers</h1>

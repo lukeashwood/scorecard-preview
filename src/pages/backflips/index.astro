@@ -16,7 +16,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'A
   numberOfItems: ITEMS.length, itemListOrder: 'https://schema.org/ItemListOrderDescending',
   itemListElement: ITEMS.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.title, url: new URL(url(`backflips/#${f.id}`), Astro.site).href })) };
 ---
-<Base title="Albanese Government backflips" description="Announced, defended, then dropped: the Albanese Government's policy backflips on tax, super, veterans, defence, migration and more, every one sourced." section="backflips/" jsonld={jsonld}>
+<Base title="Albanese Government backflips" description="Announced, defended, then dropped: the Albanese Government's policy backflips on tax, super, veterans, defence, migration and more, every one sourced." section="backflips/" jsonld={jsonld} ogImage={url('share/page/backflips.png')} ogImageAlt="Albanese Government backflips: announced, defended, then dropped">
   <div class="wrap pt-10 md:pt-14">
     <p class="eyebrow">Backflips · since May 2022</p>
     <h1 class="display mt-2 text-[clamp(34px,4.6vw,52px)]">Announced, defended, then dropped</h1>

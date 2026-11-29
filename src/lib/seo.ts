@@ -23,6 +23,7 @@ export const MEASURE_SEO: Record<string, string> = {
   bulk_billing: 'GP bulk billing rate Australia: latest figures',
   government_size: 'Size of government in the Australian economy',
   gross_debt: 'Australian government debt: latest and trend',
+  net_worth: 'Australian government net worth: assets vs debts',
   budget_balance: 'Australian budget deficit: latest and forecast',
   interest_costs: 'Interest on Australian government debt',
   spending_gdp: 'Government spending as a share of GDP, Australia',
