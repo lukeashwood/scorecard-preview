@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T12:17:36+00:00",
- "checks_total": 516,
- "checks_passed": 445,
+ "generated_at": "2026-12-01T19:53:51+00:00",
+ "checks_total": 517,
+ "checks_passed": 443,
  "checks_warn": 70,
- "checks_failed": 1,
+ "checks_failed": 4,
  "checks": [
   {
    "metric": "inflation",
@@ -24,7 +24,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (30 days old)"
+   "detail": "latest observation 2026-10-31 (31 days old)"
   },
   {
    "metric": "inflation",
@@ -45,7 +45,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (61 days old)"
+   "detail": "latest observation 2026-09-30 (62 days old)"
   },
   {
    "metric": "prices_vs_wages",
@@ -115,7 +115,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (61 days old)"
+   "detail": "latest observation 2026-09-30 (62 days old)"
   },
   {
    "metric": "real_wages",
@@ -150,7 +150,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (61 days old)"
+   "detail": "latest observation 2026-09-30 (62 days old)"
   },
   {
    "metric": "electricity",
@@ -164,7 +164,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (61 days old)"
+   "detail": "latest observation 2026-09-30 (62 days old)"
   },
   {
    "metric": "mortgage",
@@ -176,23 +176,23 @@
   {
    "metric": "interest_rates",
    "check": "cross-source check: cash rate target",
-   "status": "warn",
-   "critical": false,
-   "detail": "RBA A2 shows the 2026-11-04 decision (4.85%); Table F1.1 still shows 4.6% for 2026-10-31. Expected lag after a new decision; the A2 decision is used."
+   "status": "fail",
+   "critical": true,
+   "detail": "RBA A2 latest decision = 4.85, RBA F1.1 latest month = 4.83 (difference 0.02, tolerance 0.001)"
   },
   {
    "metric": "interest_rates",
-   "check": "plausible range: cash rate",
-   "status": "pass",
-   "critical": false,
-   "detail": "4.85 within [0, 20]"
+   "check": "metric build",
+   "status": "fail",
+   "critical": true,
+   "detail": "RuntimeError: interest_rates: cross-source mismatch on cash rate target"
   },
   {
    "metric": "consumer_confidence",
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-11-30 (0 days old)"
+   "detail": "latest observation 2026-11-30 (1 days old)"
   },
   {
    "metric": "consumer_confidence",
@@ -206,7 +206,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (30 days old)"
+   "detail": "latest observation 2026-10-31 (31 days old)"
   },
   {
    "metric": "unemployment",
@@ -227,7 +227,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "public_private_jobs",
@@ -255,7 +255,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "jobs_by_sector",
@@ -276,7 +276,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "productivity",
@@ -290,7 +290,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "gdp_per_capita",
@@ -318,7 +318,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (244 days old)"
+   "detail": "latest observation 2026-03-31 (245 days old)"
   },
   {
    "metric": "household_income",
@@ -332,7 +332,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "government_size",
@@ -346,7 +346,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "demand_growth",
@@ -374,7 +374,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "housing_accord",
@@ -388,21 +388,21 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-09-30 (62 days old)"
   },
   {
    "metric": "home_prices",
    "check": "plausible range: mean dwelling price ($'000)",
    "status": "pass",
    "critical": false,
-   "detail": "1100.4 within [300, 3000]"
+   "detail": "1050.2 within [300, 3000]"
   },
   {
    "metric": "migration",
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (244 days old)"
+   "detail": "latest observation 2026-03-31 (245 days old)"
   },
   {
    "metric": "migration",
@@ -416,7 +416,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "household_payments",
@@ -437,7 +437,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (244 days old)"
+   "detail": "latest observation 2026-03-31 (245 days old)"
   },
   {
    "metric": "people_per_home",
@@ -451,7 +451,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (61 days old)"
+   "detail": "latest observation 2026-09-30 (62 days old)"
   },
   {
    "metric": "rents_vs_wages",
@@ -465,7 +465,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (30 days old)"
+   "detail": "latest observation 2026-10-31 (31 days old)"
   },
   {
    "metric": "fuel_prices",
@@ -479,14 +479,21 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "price_to_earnings",
    "check": "plausible range: price to earnings ratio",
    "status": "pass",
    "critical": false,
-   "detail": "9.81 within [3, 20]"
+   "detail": "9.72 within [3, 20]"
+  },
+  {
+   "metric": "price_to_earnings",
+   "check": "revision detected",
+   "status": "warn",
+   "critical": false,
+   "detail": "9.8 → 9.7 for the same period (official statistics are routinely revised)"
   },
   {
    "metric": "tax_take",
@@ -500,7 +507,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (153 days old)"
+   "detail": "latest observation 2026-06-30 (154 days old)"
   },
   {
    "metric": "living_standards_decades",
@@ -514,7 +521,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (30 days old)"
+   "detail": "latest observation 2026-10-31 (31 days old)"
   },
   {
    "metric": "employment",
@@ -528,7 +535,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (30 days old)"
+   "detail": "latest observation 2026-10-31 (31 days old)"
   },
   {
    "metric": "womens_participation",
@@ -542,7 +549,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-05-31 (183 days old)"
+   "detail": "latest observation 2026-05-31 (184 days old)"
   },
   {
    "metric": "gender_pay_gap",
@@ -3410,9 +3417,9 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "fail",
    "critical": false,
-   "detail": "https://www.rslaustralia.org/allied-health-cap"
+   "detail": "https://www.rslaustralia.org/allied-health-cap returned 404"
   },
   {
    "metric": "sources",
@@ -3619,6 +3626,13 @@
   }
  ],
  "history": [
+  {
+   "generated_at": "2026-12-01T19:53:51+00:00",
+   "checks_total": 517,
+   "checks_passed": 443,
+   "checks_warn": 70,
+   "checks_failed": 4
+  },
   {
    "generated_at": "2026-11-30T12:17:36+00:00",
    "checks_total": 516,
