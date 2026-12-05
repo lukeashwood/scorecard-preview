@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T03:33:40+00:00",
- "checks_total": 517,
- "checks_passed": 440,
- "checks_warn": 73,
+ "generated_at": "2026-12-05T11:09:37+00:00",
+ "checks_total": 516,
+ "checks_passed": 442,
+ "checks_warn": 70,
  "checks_failed": 4,
  "checks": [
   {
@@ -24,7 +24,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (34 days old)"
+   "detail": "latest observation 2026-10-31 (35 days old)"
   },
   {
    "metric": "inflation",
@@ -45,7 +45,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "prices_vs_wages",
@@ -115,7 +115,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "real_wages",
@@ -150,7 +150,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "electricity",
@@ -164,7 +164,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "mortgage",
@@ -192,7 +192,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-11-30 (4 days old)"
+   "detail": "latest observation 2026-11-30 (5 days old)"
   },
   {
    "metric": "consumer_confidence",
@@ -206,7 +206,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (34 days old)"
+   "detail": "latest observation 2026-10-31 (35 days old)"
   },
   {
    "metric": "unemployment",
@@ -227,7 +227,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "public_private_jobs",
@@ -255,7 +255,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "jobs_by_sector",
@@ -276,7 +276,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "productivity",
@@ -290,7 +290,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "gdp_per_capita",
@@ -318,7 +318,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (248 days old)"
+   "detail": "latest observation 2026-03-31 (249 days old)"
   },
   {
    "metric": "household_income",
@@ -328,18 +328,11 @@
    "detail": "63510.88062117674 within [20000, 120000]"
   },
   {
-   "metric": "household_income",
-   "check": "revision detected",
-   "status": "warn",
-   "critical": false,
-   "detail": "-2.2 → -2.0 for the same period (official statistics are routinely revised)"
-  },
-  {
    "metric": "government_size",
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "government_size",
@@ -353,7 +346,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "demand_growth",
@@ -381,7 +374,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (157 days old)"
+   "detail": "latest observation 2026-06-30 (158 days old)"
   },
   {
    "metric": "housing_accord",
@@ -395,7 +388,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "home_prices",
@@ -409,7 +402,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (248 days old)"
+   "detail": "latest observation 2026-03-31 (249 days old)"
   },
   {
    "metric": "migration",
@@ -423,7 +416,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "household_payments",
@@ -444,7 +437,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (248 days old)"
+   "detail": "latest observation 2026-03-31 (249 days old)"
   },
   {
    "metric": "people_per_home",
@@ -458,7 +451,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "rents_vs_wages",
@@ -472,7 +465,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (34 days old)"
+   "detail": "latest observation 2026-10-31 (35 days old)"
   },
   {
    "metric": "fuel_prices",
@@ -486,7 +479,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (157 days old)"
+   "detail": "latest observation 2026-06-30 (158 days old)"
   },
   {
    "metric": "price_to_earnings",
@@ -507,7 +500,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (65 days old)"
+   "detail": "latest observation 2026-09-30 (66 days old)"
   },
   {
    "metric": "living_standards_decades",
@@ -521,7 +514,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (34 days old)"
+   "detail": "latest observation 2026-10-31 (35 days old)"
   },
   {
    "metric": "employment",
@@ -535,7 +528,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (34 days old)"
+   "detail": "latest observation 2026-10-31 (35 days old)"
   },
   {
    "metric": "womens_participation",
@@ -549,7 +542,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-05-31 (187 days old)"
+   "detail": "latest observation 2026-05-31 (188 days old)"
   },
   {
    "metric": "gender_pay_gap",
@@ -3032,16 +3025,16 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "warn",
+   "status": "pass",
    "critical": false,
-   "detail": "https://www.hrw.org/news/2024/11/28/australia-passes-harsh-new-anti-migration-laws returned 403 to automated check (site blocks bots). Verify manually"
+   "detail": "https://www.hrw.org/news/2024/11/28/australia-passes-harsh-new-anti-migration-laws"
   },
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "warn",
+   "status": "pass",
    "critical": false,
-   "detail": "https://www.hrw.org/news/2026/03/12/australias-cynical-and-cruel-bill-to-suspend-temporary-visas-0 returned 403 to automated check (site blocks bots). Verify manually"
+   "detail": "https://www.hrw.org/news/2026/03/12/australias-cynical-and-cruel-bill-to-suspend-temporary-visas-0"
   },
   {
    "metric": "sources",
@@ -3626,6 +3619,13 @@
   }
  ],
  "history": [
+  {
+   "generated_at": "2026-12-05T11:09:37+00:00",
+   "checks_total": 516,
+   "checks_passed": 442,
+   "checks_warn": 70,
+   "checks_failed": 4
+  },
   {
    "generated_at": "2026-12-04T03:33:40+00:00",
    "checks_total": 517,
