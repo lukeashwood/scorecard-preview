@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T13:40:32+00:00",
+ "generated_at": "2026-12-09T15:28:28+00:00",
  "checks_total": 516,
- "checks_passed": 441,
- "checks_warn": 70,
+ "checks_passed": 439,
+ "checks_warn": 72,
  "checks_failed": 5,
  "checks": [
   {
@@ -24,7 +24,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (38 days old)"
+   "detail": "latest observation 2026-10-31 (39 days old)"
   },
   {
    "metric": "inflation",
@@ -45,7 +45,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "prices_vs_wages",
@@ -115,7 +115,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "real_wages",
@@ -150,7 +150,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "electricity",
@@ -164,7 +164,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (38 days old)"
+   "detail": "latest observation 2026-10-31 (39 days old)"
   },
   {
    "metric": "mortgage",
@@ -192,7 +192,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-11-30 (8 days old)"
+   "detail": "latest observation 2026-11-30 (9 days old)"
   },
   {
    "metric": "consumer_confidence",
@@ -206,7 +206,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (38 days old)"
+   "detail": "latest observation 2026-10-31 (39 days old)"
   },
   {
    "metric": "unemployment",
@@ -227,7 +227,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "public_private_jobs",
@@ -255,7 +255,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "jobs_by_sector",
@@ -276,7 +276,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "productivity",
@@ -290,7 +290,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "gdp_per_capita",
@@ -318,7 +318,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (252 days old)"
+   "detail": "latest observation 2026-03-31 (253 days old)"
   },
   {
    "metric": "household_income",
@@ -332,7 +332,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "government_size",
@@ -346,7 +346,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "demand_growth",
@@ -374,7 +374,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (161 days old)"
+   "detail": "latest observation 2026-06-30 (162 days old)"
   },
   {
    "metric": "housing_accord",
@@ -388,7 +388,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "home_prices",
@@ -402,7 +402,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (252 days old)"
+   "detail": "latest observation 2026-03-31 (253 days old)"
   },
   {
    "metric": "migration",
@@ -416,7 +416,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "household_payments",
@@ -437,7 +437,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (252 days old)"
+   "detail": "latest observation 2026-03-31 (253 days old)"
   },
   {
    "metric": "people_per_home",
@@ -451,7 +451,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "rents_vs_wages",
@@ -465,7 +465,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (38 days old)"
+   "detail": "latest observation 2026-10-31 (39 days old)"
   },
   {
    "metric": "fuel_prices",
@@ -479,7 +479,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (161 days old)"
+   "detail": "latest observation 2026-06-30 (162 days old)"
   },
   {
    "metric": "price_to_earnings",
@@ -500,7 +500,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (69 days old)"
+   "detail": "latest observation 2026-09-30 (70 days old)"
   },
   {
    "metric": "living_standards_decades",
@@ -514,7 +514,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (38 days old)"
+   "detail": "latest observation 2026-10-31 (39 days old)"
   },
   {
    "metric": "employment",
@@ -528,7 +528,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (38 days old)"
+   "detail": "latest observation 2026-10-31 (39 days old)"
   },
   {
    "metric": "womens_participation",
@@ -542,7 +542,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-05-31 (191 days old)"
+   "detail": "latest observation 2026-05-31 (192 days old)"
   },
   {
    "metric": "gender_pay_gap",
@@ -1149,9 +1149,9 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "fail",
    "critical": false,
-   "detail": "https://minerals.org.au/resources/opening-statement-by-minerals-council-of-australia-ceo-tania-constable-to-senate-environment-and-communication-legislation-committee/"
+   "detail": "https://minerals.org.au/resources/opening-statement-by-minerals-council-of-australia-ceo-tania-constable-to-senate-environment-and-communication-legislation-committee/ returned 523"
   },
   {
    "metric": "sources",
@@ -1261,9 +1261,9 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://researchportalplus.anu.edu.au/en/publications/the-relationship-between-immigration-to-australia-and-the-labour-/"
+   "detail": "https://researchportalplus.anu.edu.au/en/publications/the-relationship-between-immigration-to-australia-and-the-labour-/ returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
@@ -3060,9 +3060,9 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "fail",
+   "status": "pass",
    "critical": false,
-   "detail": "https://www.legislation.gov.au/C2022A00037/latest/text returned 500"
+   "detail": "https://www.legislation.gov.au/C2022A00037/latest/text"
   },
   {
    "metric": "sources",
@@ -3277,9 +3277,9 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://www.legislation.gov.au/C2026A00083/latest/text"
+   "detail": "https://www.legislation.gov.au/C2026A00083/latest/text did not respond in time to the automated check. Verify manually"
   },
   {
    "metric": "sources",
@@ -3619,6 +3619,13 @@
   }
  ],
  "history": [
+  {
+   "generated_at": "2026-12-09T15:28:28+00:00",
+   "checks_total": 516,
+   "checks_passed": 439,
+   "checks_warn": 72,
+   "checks_failed": 5
+  },
   {
    "generated_at": "2026-12-08T13:40:32+00:00",
    "checks_total": 516,
@@ -4241,13 +4248,6 @@
    "checks_passed": 56,
    "checks_warn": 0,
    "checks_failed": 2
-  },
-  {
-   "generated_at": "2026-09-14T12:10:02+00:00",
-   "checks_total": 54,
-   "checks_passed": 48,
-   "checks_warn": 2,
-   "checks_failed": 4
   }
  ]
 }
