@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T15:28:28+00:00",
+ "generated_at": "2026-12-10T17:16:12+00:00",
  "checks_total": 516,
- "checks_passed": 439,
- "checks_warn": 72,
- "checks_failed": 5,
+ "checks_passed": 432,
+ "checks_warn": 80,
+ "checks_failed": 4,
  "checks": [
   {
    "metric": "inflation",
@@ -24,7 +24,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (39 days old)"
+   "detail": "latest observation 2026-10-31 (40 days old)"
   },
   {
    "metric": "inflation",
@@ -45,7 +45,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "prices_vs_wages",
@@ -115,7 +115,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "real_wages",
@@ -150,7 +150,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "electricity",
@@ -164,7 +164,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (39 days old)"
+   "detail": "latest observation 2026-10-31 (40 days old)"
   },
   {
    "metric": "mortgage",
@@ -192,7 +192,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-11-30 (9 days old)"
+   "detail": "latest observation 2026-11-30 (10 days old)"
   },
   {
    "metric": "consumer_confidence",
@@ -206,7 +206,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (39 days old)"
+   "detail": "latest observation 2026-10-31 (40 days old)"
   },
   {
    "metric": "unemployment",
@@ -227,7 +227,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "public_private_jobs",
@@ -255,7 +255,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "jobs_by_sector",
@@ -276,7 +276,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "productivity",
@@ -290,7 +290,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "gdp_per_capita",
@@ -318,7 +318,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (253 days old)"
+   "detail": "latest observation 2026-03-31 (254 days old)"
   },
   {
    "metric": "household_income",
@@ -332,7 +332,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "government_size",
@@ -346,7 +346,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "demand_growth",
@@ -374,7 +374,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (162 days old)"
+   "detail": "latest observation 2026-06-30 (163 days old)"
   },
   {
    "metric": "housing_accord",
@@ -388,7 +388,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "home_prices",
@@ -402,7 +402,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (253 days old)"
+   "detail": "latest observation 2026-03-31 (254 days old)"
   },
   {
    "metric": "migration",
@@ -416,7 +416,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "household_payments",
@@ -437,7 +437,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-03-31 (253 days old)"
+   "detail": "latest observation 2026-03-31 (254 days old)"
   },
   {
    "metric": "people_per_home",
@@ -451,7 +451,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "rents_vs_wages",
@@ -465,7 +465,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (39 days old)"
+   "detail": "latest observation 2026-10-31 (40 days old)"
   },
   {
    "metric": "fuel_prices",
@@ -479,7 +479,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-06-30 (162 days old)"
+   "detail": "latest observation 2026-06-30 (163 days old)"
   },
   {
    "metric": "price_to_earnings",
@@ -500,7 +500,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-09-30 (70 days old)"
+   "detail": "latest observation 2026-09-30 (71 days old)"
   },
   {
    "metric": "living_standards_decades",
@@ -514,7 +514,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (39 days old)"
+   "detail": "latest observation 2026-10-31 (40 days old)"
   },
   {
    "metric": "employment",
@@ -528,7 +528,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-10-31 (39 days old)"
+   "detail": "latest observation 2026-10-31 (40 days old)"
   },
   {
    "metric": "womens_participation",
@@ -542,7 +542,7 @@
    "check": "freshness",
    "status": "pass",
    "critical": false,
-   "detail": "latest observation 2026-05-31 (192 days old)"
+   "detail": "latest observation 2026-05-31 (193 days old)"
   },
   {
    "metric": "gender_pay_gap",
@@ -1086,58 +1086,58 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://lawcouncil.au/media/media-releases/extraordinary-asio-powers-should-not-become-permanent-without-further-justification"
+   "detail": "https://lawcouncil.au/media/media-releases/extraordinary-asio-powers-should-not-become-permanent-without-further-justification returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://lawcouncil.au/media/media-releases/mandatory-sentencing-is-not-the-answer"
+   "detail": "https://lawcouncil.au/media/media-releases/mandatory-sentencing-is-not-the-answer returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://lawcouncil.au/media/news/asio-amendment-bill-no--2-2025-advocacy-update"
+   "detail": "https://lawcouncil.au/media/news/asio-amendment-bill-no--2-2025-advocacy-update returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://lawcouncil.au/media/news/combatting-antisemitism-hate-and-extremism-bill"
+   "detail": "https://lawcouncil.au/media/news/combatting-antisemitism-hate-and-extremism-bill returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://lawcouncil.au/media/news/national-disability-insurance-scheme-amendment-securing-the-ndis-for-future-generations-bill-2026"
+   "detail": "https://lawcouncil.au/media/news/national-disability-insurance-scheme-amendment-securing-the-ndis-for-future-generations-bill-2026 returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://lawcouncil.au/media/news/privacy-and-other-legislation-amendment-bill-2024"
+   "detail": "https://lawcouncil.au/media/news/privacy-and-other-legislation-amendment-bill-2024 returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://lawcouncil.au/media/news/secrecy-provisions-amendment-repealing-offences-bill-2026"
+   "detail": "https://lawcouncil.au/media/news/secrecy-provisions-amendment-repealing-offences-bill-2026 returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://lawcouncil.au/resources/submissions/online-safety-amendment-social-media-minimum-age-bill-2024"
+   "detail": "https://lawcouncil.au/resources/submissions/online-safety-amendment-social-media-minimum-age-bill-2024 returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
@@ -1149,9 +1149,9 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "fail",
+   "status": "pass",
    "critical": false,
-   "detail": "https://minerals.org.au/resources/opening-statement-by-minerals-council-of-australia-ceo-tania-constable-to-senate-environment-and-communication-legislation-committee/ returned 523"
+   "detail": "https://minerals.org.au/resources/opening-statement-by-minerals-council-of-australia-ceo-tania-constable-to-senate-environment-and-communication-legislation-committee/"
   },
   {
    "metric": "sources",
@@ -1268,9 +1268,9 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "pass",
+   "status": "warn",
    "critical": false,
-   "detail": "https://results.aec.gov.au/29581/Website/ReferendumNationalResults-29581.htm"
+   "detail": "https://results.aec.gov.au/29581/Website/ReferendumNationalResults-29581.htm returned 403 to automated check (site blocks bots). Verify manually"
   },
   {
    "metric": "sources",
@@ -3277,9 +3277,9 @@
   {
    "metric": "sources",
    "check": "link resolves",
-   "status": "warn",
+   "status": "pass",
    "critical": false,
-   "detail": "https://www.legislation.gov.au/C2026A00083/latest/text did not respond in time to the automated check. Verify manually"
+   "detail": "https://www.legislation.gov.au/C2026A00083/latest/text"
   },
   {
    "metric": "sources",
@@ -3619,6 +3619,13 @@
   }
  ],
  "history": [
+  {
+   "generated_at": "2026-12-10T17:16:12+00:00",
+   "checks_total": 516,
+   "checks_passed": 432,
+   "checks_warn": 80,
+   "checks_failed": 4
+  },
   {
    "generated_at": "2026-12-09T15:28:28+00:00",
    "checks_total": 516,
@@ -4241,13 +4248,6 @@
    "checks_passed": 59,
    "checks_warn": 0,
    "checks_failed": 1
-  },
-  {
-   "generated_at": "2026-09-14T12:14:31+00:00",
-   "checks_total": 58,
-   "checks_passed": 56,
-   "checks_warn": 0,
-   "checks_failed": 2
   }
  ]
 }
