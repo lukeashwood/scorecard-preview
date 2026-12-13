@@ -69,7 +69,7 @@ export default function HouseholdCalc({ then, now, cpi, wpi, periodLabel, mortga
         <div className="grid content-start gap-4 border-b border-rule p-5 md:p-7 lg:border-b-0 lg:border-r">
           <div>
             <p className="eyebrow">Your household</p>
-            <h3 className="mt-1 font-display text-[24px] font-semibold leading-tight">Are you better or worse off?</h3>
+            <h2 className="mt-1 font-display text-[24px] font-semibold leading-tight">Are you better or worse off?</h2>
             <p className="mt-1.5 text-[15px] text-ink-2">Enter what you earn now, before tax. We compare it with what the same pay was worth after tax in {then.label}, in today’s dollars.</p>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
